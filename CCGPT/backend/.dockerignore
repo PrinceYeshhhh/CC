@@ -1,0 +1,62 @@
+# Environment and secrets (never in image)
+.env
+.env.*
+!.env.example
+
+# Version control
+.git
+.gitignore
+
+# Python cache and bytecode
+__pycache__
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Tests and coverage (not needed at runtime)
+tests/
+coverage/
+coverage.*
+htmlcov/
+*.coverage
+.pytest_cache/
+test-coverage.xml
+test-junit.xml
+test_report.*
+test-output*.txt
+
+# Dev tools and scripts (not runtime)
+dev-tools/
+scripts/
+run_*.py
+performance_test.py
+comprehensive_smoke_test.py
+security_audit.py
+migration_health_check.py
+
+# Documentation and audit files (not runtime)
+*.md
+!README.md
+
+# Logs and local data
+*.log
+logs/
+*.db
+*.sqlite3
+uploads/
+chroma_db/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Virtual env and build
+venv/
+env/
+dist/
+build/
+*.egg-info/

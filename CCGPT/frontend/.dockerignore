@@ -1,0 +1,41 @@
+# Dependencies (installed via npm ci)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment (never in image)
+.env
+.env.*
+!.env.example
+
+# Build output (rebuilt in container)
+dist/
+build/
+
+# Tests and coverage (not needed in production image)
+coverage/
+*.lcov
+test_results.txt
+test_output.txt
+__tests__/
+**/*.test.ts
+**/*.test.tsx
+**/*.spec.ts
+**/*.spec.tsx
+
+# Docs and dev (not runtime)
+*.md
+!README.md
+vercel-debugging-guide.md
+PERF.md
+PERFORMANCE-DELIVERABLE.md
+PHASE*.md
+
+# Version control and IDE
+.git
+.gitignore
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

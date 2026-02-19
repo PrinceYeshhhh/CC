@@ -1,0 +1,26 @@
+# Development Dependencies
+
+# Testing
+pytest>=7.4,<9.0
+pytest-cov>=4.1,<6.0
+pytest-asyncio>=0.21,<0.25
+pytest-mock>=3.11,<4.0
+pytest-timeout>=2.3,<3.0
+
+# Linting & Formatting
+flake8>=6.1,<8.0
+black>=23.11,<25.0
+isort>=5.12,<6.0
+mypy>=1.7,<2.0
+types-requests
+types-redis
+
+# Security & QA
+bandit>=1.7,<2.0
+
+# HTTP testing utilities
+respx>=0.20,<0.22
+requests-mock>=1.11,<2.0
+
+# Async test helpers
+anyio>=3.7,<4.0
